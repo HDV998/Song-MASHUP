@@ -2,11 +2,6 @@
 
 Download YouTube videos, extract audio clips, and merge them into a single mashup MP3 file. Includes both a command-line tool and a web interface.
 
-## What's Inside
-
-**Program 1** - Command line script that does the heavy lifting  
-**Program 2** - Flask web app with a form and email delivery
-
 ## Setup
 
 ### Install Dependencies
@@ -17,28 +12,6 @@ pip install yt-dlp moviepy==1.0.3 pydub flask
 You'll also need:
 - **Node.js** - Download from nodejs.org
 - **FFmpeg** - Google "install ffmpeg [your OS]" for instructions
-
-### YouTube Cookies (Important!)
-
-YouTube blocks bots, so you need to give the script your login cookies:
-
-1. Install the browser extension **"Get cookies.txt LOCALLY"**
-2. Go to youtube.com (make sure you're logged in)
-3. Click the extension and export as `cookies.txt`
-4. Put `cookies.txt` in this folder
-
-### Email Setup (for web app)
-
-Open `app.py` and change these lines:
-```python
-SENDER_EMAIL        = "your_email@gmail.com"
-SENDER_APP_PASSWORD = "your_app_password_here"
-```
-
-For Gmail, you need an App Password (not your regular password):
-- Go to Google Account → Security → 2-Step Verification (turn it on)
-- Search "App Passwords" → Generate one for Mail
-- Copy the 16-character password
 
 ## Usage
 
